@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=PlusJakartaSans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-primary: #FFCE1B;
+  --color-primary-light: rgba(255,206,27,0.1);
+  --color-success: #065F46;
+  --color-success-light: rgba(6,95,70,0.1);
+  --color-background: #F2F3F5;
+  --color-gray-100: #F3F4F6;
+  --color-gray-200: #E5E7EB;
+  --color-gray-300: #D1D5DB;
+  --color-gray-400: #9CA3AF;
+  --color-gray-500: #6B7280;
+  --color-gray-600: #4B5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1F2937;
+  --color-gray-900: #111827;
+  --color-red-500: #EF4444;
+
+  /* Border radius */
+  --radius-card: 32px;
+  --radius-button: 24px;
+  --radius-pill: 9999px;
+
+  /* Box shadows */
+  --shadow-small: 0 1px 3px rgba(0,0,0,0.05);
+  --shadow-medium: 0 2px 6px rgba(0,0,0,0.08);
+  --shadow-large: 0 4px 12px rgba(0,0,0,0.10);
+
+  /* Font family */
+  --font-sans: 'PlusJakartaSans', 'sans-serif';
+}
+
+@layer base {
+  body {
+    background-color: var(--color-background);
+    color: var(--color-gray-900);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Custom utility classes to match the existing code */
+.bg-primary { background-color: var(--color-primary); }
+.bg-background { background-color: var(--color-background); }
+.rounded-card { border-radius: var(--radius-card); }
+.rounded-button { border-radius: var(--radius-button); }
+.shadow-medium { box-shadow: var(--shadow-medium); }
+.font-sans { font-family: var(--font-sans); }
